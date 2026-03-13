@@ -1,0 +1,27 @@
+# Compilados
+*.class
+
+# Logs
+*.log
+
+# Build
+/target/
+/bin/
+/build/
+/out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
